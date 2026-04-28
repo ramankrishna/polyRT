@@ -36,5 +36,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `ImageBlock` and `AudioBlock` are stubs; backends do not yet pass non-text content.
 * Token-count usage on streaming MLX is approximate.
 
-[Unreleased]: https://github.com/<placeholder>/polyrt/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/<placeholder>/polyrt/releases/tag/v0.1.0
+[Unreleased]: https://github.com/ramankrishna/polyRT/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/ramankrishna/polyRT/releases/tag/v0.1.0

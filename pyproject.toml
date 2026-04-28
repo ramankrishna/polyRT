@@ -42,9 +42,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage      = "https://github.com/<placeholder>/polyrt"
-Documentation = "https://github.com/<placeholder>/polyrt#readme"
-Issues        = "https://github.com/<placeholder>/polyrt/issues"
+Homepage      = "https://github.com/ramankrishna/polyRT"
+Documentation = "https://github.com/ramankrishna/polyRT#readme"
+Issues        = "https://github.com/ramankrishna/polyRT/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/polyrt"]

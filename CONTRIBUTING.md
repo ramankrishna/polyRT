@@ -3,7 +3,7 @@
 ## Dev setup
 
 ```sh
-git clone https://github.com/<your-org-or-user>/polyrt.git
+git clone https://github.com/ramankrishna/polyRT.git
 cd polyrt
 python -m venv .venv && source .venv/bin/activate
 pip install -e .[dev,anthropic,openai]
