@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1]
+
+### Added
+
+* `"anthropic"` is now accepted as an alias for the `"claude"` backend. Both
+  `polyrt.get("anthropic")` and `polyrt.generate("anthropic", ...)` resolve to
+  `ClaudeBackend`, matching the vendor name users often reach for first.
+  (Closes #1.)
+
+### Fixed
+
+* `tests/unit/test_registry.py::test_get_imports_bundled_backend` no longer
+  depends on `polyrt.backends.claude` being absent from `sys.modules`; it now
+  forces a re-import so test order does not affect the result.
+
 ## [0.1.0]
 
 ### Added
@@ -36,5 +51,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `ImageBlock` and `AudioBlock` are stubs; backends do not yet pass non-text content.
 * Token-count usage on streaming MLX is approximate.
 
-[Unreleased]: https://github.com/ramankrishna/polyRT/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/ramankrishna/polyRT/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/ramankrishna/polyRT/releases/tag/v0.1.1
 [0.1.0]: https://github.com/ramankrishna/polyRT/releases/tag/v0.1.0

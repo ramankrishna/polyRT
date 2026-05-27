@@ -305,3 +305,4 @@ class ClaudeBackend:
 
 
 register("claude", ClaudeBackend)
+register("anthropic", ClaudeBackend)

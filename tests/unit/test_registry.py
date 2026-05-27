@@ -59,8 +59,13 @@ def test_get_unknown_raises(monkeypatch: pytest.MonkeyPatch) -> None:
 
 def test_get_imports_bundled_backend(monkeypatch: pytest.MonkeyPatch) -> None:
     """Importing a bundled backend module is enough to register it."""
+    import sys
+
     monkeypatch.setattr(registry, "_FACTORIES", dict(registry._FACTORIES))
     registry._FACTORIES.pop("claude", None)
+    # Force the lazy import to actually re-execute the module body even if a
+    # previous test already imported it.
+    sys.modules.pop("polyrt.backends.claude", None)
     # claude requires ANTHROPIC_API_KEY, so we just check the factory becomes available.
     monkeypatch.setenv("ANTHROPIC_API_KEY", "dummy-for-test")
     impl = registry.get("claude")

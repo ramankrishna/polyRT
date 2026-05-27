@@ -98,9 +98,12 @@ print(f"{result.parsed.name}, {result.parsed.country} — pop {result.parsed.pop
 
 | Backend | Capabilities | Extra |
 | --- | --- | --- |
-| `claude` | schema, tools, vision, streaming | `polyrt[anthropic]` |
+| `claude` (alias: `anthropic`) | schema, tools, vision, streaming | `polyrt[anthropic]` |
 | `openai` | schema, tools, vision, streaming | `polyrt[openai]` |
 | `mlx` | streaming (schema/tools/vision come in v0.2) | `polyrt[mlx]` |
+
+`polyrt.generate("anthropic", ...)` and `polyrt.generate("claude", ...)` are
+equivalent — pick whichever name reads better in your call site.
 
 ## Schema enforcement
 

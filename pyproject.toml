@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "polyrt"
-version = "0.1.0"
+version = "0.1.1"
 description = "Unified Python interface for LLMs across local and cloud backends."
 readme = "README.md"
 license = { text = "Apache-2.0" }
